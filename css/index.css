@@ -1,0 +1,303 @@
+/* ============================================================
+   SAVIOUR KENTE VENTURES — Design System
+   Color palette derived from traditional kente symbolism:
+   Gold = royalty/wealth, Green = renewal/harvest,
+   Black = maturity/ancestral, Red = sacrifice/spirit,
+   Blue = peace/harmony
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Design Tokens ────────────────────────────────────────── */
+:root {
+  /* Primary Palette — Kente Gold */
+  --gold-50:  #FDF8E8;
+  --gold-100: #FAF0C8;
+  --gold-200: #F5E08E;
+  --gold-300: #EDCC54;
+  --gold-400: #D4A843;
+  --gold-500: #B8860B;
+  --gold-600: #9A6F09;
+  --gold-700: #7C5907;
+  --gold-800: #5E4305;
+  --gold-900: #3F2D03;
+
+  /* Accent — Royal Green */
+  --green-50:  #EDF5E6;
+  --green-100: #D4E8C2;
+  --green-200: #A8D085;
+  --green-300: #7DB848;
+  --green-400: #5A9A2A;
+  --green-500: #2D5016;
+  --green-600: #254213;
+  --green-700: #1D340F;
+  --green-800: #15260B;
+  --green-900: #0D1807;
+
+  /* Neutral — Ancestral Black */
+  --black-50:  #F2F2F2;
+  --black-100: #E6E6E6;
+  --black-200: #CCCCCC;
+  --black-300: #999999;
+  --black-400: #666666;
+  --black-500: #333333;
+  --black-600: #262626;
+  --black-700: #1A1A1A;
+  --black-800: #111111;
+  --black-900: #0A0A0A;
+
+  /* Accent — Ceremonial Red */
+  --red-400: #C0392B;
+  --red-500: #8B2500;
+  --red-600: #6B1C00;
+
+  /* Accent — Spirit Blue */
+  --blue-400: #2E86AB;
+  --blue-500: #1E3A5F;
+
+  /* WhatsApp Green */
+  --whatsapp: #25D366;
+  --whatsapp-dark: #128C7E;
+
+  /* Semantic Tokens */
+  --color-bg:         var(--black-900);
+  --color-bg-elevated: var(--black-800);
+  --color-bg-card:    var(--black-700);
+  --color-bg-subtle:  var(--black-600);
+  --color-surface:    rgba(26, 26, 26, 0.85);
+
+  --color-text:       #F5F0E1;
+  --color-text-muted: var(--black-300);
+  --color-text-dim:   var(--black-400);
+
+  --color-primary:    var(--gold-400);
+  --color-primary-hover: var(--gold-300);
+  --color-accent:     var(--green-400);
+  --color-accent-hover: var(--green-300);
+  --color-danger:     var(--red-400);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-xs:   0.75rem;
+  --text-sm:   0.875rem;
+  --text-base: 1rem;
+  --text-lg:   1.125rem;
+  --text-xl:   1.25rem;
+  --text-2xl:  1.5rem;
+  --text-3xl:  1.875rem;
+  --text-4xl:  2.25rem;
+  --text-5xl:  3rem;
+  --text-6xl:  3.75rem;
+  --text-7xl:  4.5rem;
+
+  /* Spacing */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Border Radius */
+  --radius-sm:  0.375rem;
+  --radius-md:  0.5rem;
+  --radius-lg:  0.75rem;
+  --radius-xl:  1rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 2px rgba(0,0,0,0.3);
+  --shadow-md:  0 4px 12px rgba(0,0,0,0.4);
+  --shadow-lg:  0 8px 30px rgba(0,0,0,0.5);
+  --shadow-xl:  0 20px 60px rgba(0,0,0,0.6);
+  --shadow-glow: 0 0 30px rgba(212, 168, 67, 0.15);
+
+  /* Transitions */
+  --ease-out:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+
+  /* Layout */
+  --max-width: 1280px;
+  --header-height: 80px;
+}
+
+/* ── Reset & Base ─────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, textarea, select {
+  font-family: var(--font-body);
+}
+
+/* Keyboard focus indicators — WCAG 2.1 AA compliance */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--gold-400);
+  outline-offset: 2px;
+}
+
+/* ── Utility Classes ──────────────────────────────────────── */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.section {
+  padding: var(--space-24) 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: var(--space-16);
+}
+
+.section-header h2 {
+  font-size: var(--text-4xl);
+  margin-bottom: var(--space-4);
+  background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-header p {
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.section-subtitle {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+}
+
+
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Kente Pattern Decorative Border ──────────────────────── */
+
+.kente-border-thin {
+  height: 3px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--gold-400) 0px,
+    var(--gold-400) 15px,
+    var(--green-500) 15px,
+    var(--green-500) 25px,
+    var(--black-700) 25px,
+    var(--black-700) 30px
+  );
+}
+
+/* ── Scrollbar Styling ────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--black-800);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold-600);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-500);
+}
+
+/* ── Selection ────────────────────────────────────────────── */
+::selection {
+  background: var(--gold-500);
+  color: var(--black-900);
+}

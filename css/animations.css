@@ -1,0 +1,240 @@
+/* ============================================================
+   SAVIOUR KENTE VENTURES — Animations
+   Inspired by the rhythmic, woven nature of kente craft
+   ============================================================ */
+
+/* ── Gold Shimmer — Brand text effect ─────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+/* ── Float Pulse — WhatsApp button ────────────────────────── */
+@keyframes float-pulse {
+  0%, 100% {
+    transform: translateY(0);
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+  }
+  50% {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
+  }
+}
+
+/* ── Fade In Up — Scroll reveal ───────────────────────────── */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+
+
+/* ── Weave Pattern — Decorative loading ───────────────────── */
+@keyframes weave {
+  0%   { background-position: 0 0; }
+  100% { background-position: 90px 0; }
+}
+
+
+
+/* ── Scroll Reveal Classes ────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+
+
+/* Stagger children */
+.stagger-children .reveal:nth-child(1) { transition-delay: 0ms; }
+.stagger-children .reveal:nth-child(2) { transition-delay: 100ms; }
+.stagger-children .reveal:nth-child(3) { transition-delay: 200ms; }
+.stagger-children .reveal:nth-child(4) { transition-delay: 300ms; }
+.stagger-children .reveal:nth-child(5) { transition-delay: 400ms; }
+.stagger-children .reveal:nth-child(6) { transition-delay: 500ms; }
+.stagger-children .reveal:nth-child(7) { transition-delay: 600ms; }
+.stagger-children .reveal:nth-child(8) { transition-delay: 700ms; }
+.stagger-children .reveal:nth-child(9) { transition-delay: 800ms; }
+
+/* ── Hero Entrance ────────────────────────────────────────── */
+.hero-enter .hero-badge {
+  animation: fadeInDown 0.8s ease-out 0.2s both;
+}
+
+.hero-enter h1 {
+  animation: fadeInUp 1s ease-out 0.4s both;
+}
+
+.hero-enter .hero-tagline {
+  animation: fadeInUp 0.8s ease-out 0.7s both;
+}
+
+.hero-enter .hero-cta {
+  animation: fadeInUp 0.8s ease-out 0.9s both;
+}
+
+.hero-enter .hero-delivery {
+  animation: fadeIn 0.8s ease-out 1.2s both;
+}
+
+/* ── Kente Border Animation ───────────────────────────────── */
+.kente-border-animated {
+  height: 6px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--gold-400) 0px,
+    var(--gold-400) 20px,
+    var(--green-500) 20px,
+    var(--green-500) 40px,
+    var(--red-500) 40px,
+    var(--red-500) 50px,
+    var(--black-700) 50px,
+    var(--black-700) 60px,
+    var(--gold-400) 60px,
+    var(--gold-400) 80px,
+    var(--blue-500) 80px,
+    var(--blue-500) 90px
+  );
+  background-size: 90px 6px;
+  animation: weave 3s linear infinite;
+}
+
+/* ── Product Card Hover Glow ──────────────────────────────── */
+.product-card::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, var(--gold-400), transparent, var(--green-500));
+  opacity: 0;
+  z-index: -1;
+  transition: opacity var(--duration-normal);
+}
+
+.product-card:hover::before {
+  opacity: 0.15;
+}
+
+/* ── Smooth Loader ────────────────────────────────────────── */
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--black-900);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.6s ease-out, visibility 0.6s ease-out;
+}
+
+.page-loader.loaded {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loader-logo {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 800;
+  background: linear-gradient(90deg, var(--gold-300), var(--gold-500), var(--gold-200), var(--gold-400));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 2s ease-in-out infinite;
+  margin-bottom: var(--space-6);
+}
+
+.loader-bar {
+  width: 200px;
+  height: 3px;
+  background: var(--black-700);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.loader-bar-inner {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold-400), var(--green-500));
+  border-radius: var(--radius-full);
+  animation: loader-fill 1.5s ease-out forwards;
+}
+
+@keyframes loader-fill {
+  from { width: 0; }
+  to   { width: 100%; }
+}
