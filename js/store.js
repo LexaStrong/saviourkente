@@ -121,6 +121,270 @@ const PRODUCTS = [
     description: 'Elegant women\'s two-piece kente outfit with peplum blouse and wrap skirt. Hand-woven fabric with modern tailoring. Custom sizing available.',
     details: 'Sizes: XS-3XL | Material: Hand-woven Kente | Custom Sizing: Available'
   }
+  ,{
+    id: 'kc-grid-001',
+    name: 'Kente Cloth Pattern 1',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-1.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-002',
+    name: 'Kente Cloth Pattern 2',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-2.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-003',
+    name: 'Kente Cloth Pattern 3',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-3.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-004',
+    name: 'Kente Cloth Pattern 4',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-4.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-005',
+    name: 'Kente Cloth Pattern 5',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-5.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-006',
+    name: 'Kente Cloth Pattern 6',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-6.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-007',
+    name: 'Kente Cloth Pattern 7',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-7.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-008',
+    name: 'Kente Cloth Pattern 8',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-8.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-009',
+    name: 'Kente Cloth Pattern 9',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-9.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-010',
+    name: 'Kente Cloth Pattern 10',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-10.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-011',
+    name: 'Kente Cloth Pattern 11',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-11.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-012',
+    name: 'Kente Cloth Pattern 12',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-12.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-013',
+    name: 'Kente Cloth Pattern 13',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-13.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-014',
+    name: 'Kente Cloth Pattern 14',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-14.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-015',
+    name: 'Kente Cloth Pattern 15',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-15.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-016',
+    name: 'Kente Cloth Pattern 16',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-16.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-017',
+    name: 'Kente Cloth Pattern 17',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-17.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-018',
+    name: 'Kente Cloth Pattern 18',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-18.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-019',
+    name: 'Kente Cloth Pattern 19',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-19.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-020',
+    name: 'Kente Cloth Pattern 20',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-20.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-021',
+    name: 'Kente Cloth Pattern 21',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-21.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-022',
+    name: 'Kente Cloth Pattern 22',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-22.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-023',
+    name: 'Kente Cloth Pattern 23',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-23.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
+  ,{
+    id: 'kc-grid-024',
+    name: 'Kente Cloth Pattern 24',
+    category: 'kente-cloth',
+    price: 450,
+    wholesalePrice: 380,
+    image: 'assets/product-grid-24.jpg',
+    badge: null,
+    description: 'Authentic hand-woven kente cloth pattern. Perfect for ceremonies and celebrations.',
+    details: 'Size: 12ft x 6ft | Material: Cotton/Silk Blend | Weave Time: 2-3 weeks'
+  }
 ];
 
 const CATEGORIES = [
